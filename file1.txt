@@ -1,8 +1,12 @@
 This is file one for git course.
 
+<<<<<<< HEAD
 
 2026 is started.
 
 new changes.
 
 next featureeeeees 
+
+not coming back .....
+
